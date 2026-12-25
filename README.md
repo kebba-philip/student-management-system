@@ -1,5 +1,3 @@
-cat > README.md << 'EOF'
-
 # Student Management System
 
 MERN stack (MongoDB, Express, React, Node.js) application with JWT auth and role-based access (admin/user).
