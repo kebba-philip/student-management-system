@@ -4,8 +4,20 @@ MERN stack (MongoDB, Express, React, Node.js) application with JWT auth and role
 
 ## Live URLs
 
-- Frontend: _TBD_
-- Backend: _TBD_
+## Live URLs
+
+- Frontend: https://sms-frontend-xxxx.netlify.app
+- Backend: https://sms-backend-xxxx.onrender.com
+- Health: https://sms-backend-xxxx.onrender.com/api/health
+
+## Repository
+
+- GitHub: https://github.com/kebba-philip/student-management-system.git
+
+## Database
+
+- MongoDB Atlas cluster: cluster0 (M0 free)
+- Database name: student_management
 
 ## Stack
 
