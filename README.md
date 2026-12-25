@@ -4,9 +4,9 @@ MERN stack (MongoDB, Express, React, Node.js) application with JWT auth and role
 
 ## Live URLs
 
-- Frontend: https://sms-frontend-xxxx.netlify.app
-- Backend: https://sms-backend-xxxx.onrender.com
-- Health: https://sms-backend-xxxx.onrender.com/api/health
+- Frontend: https://sm-frontend.netlify.app/
+- Backend: https://sms-backend-n9w8.onrender.com
+- Health: https://sms-backend-n9w8.onrender.com/api/health
 
 ## Repository
 
