@@ -7,6 +7,9 @@ import Login from "./pages/Login";
 import Register from "./pages/Register";
 import CourseList from "./pages/CourseList";
 import CourseForm from "./pages/CourseForm";
+import StudentList from "./pages/StudentList";
+import StudentForm from "./pages/StudentForm";
+import StudentDetail from "./pages/StudentDetail";
 
 export default function App() {
   return (
@@ -48,6 +51,42 @@ export default function App() {
               <PrivateRoute>
                 <RoleGuard role="admin">
                   <CourseForm />
+                </RoleGuard>
+              </PrivateRoute>
+            }
+          />
+          <Route
+            path="/students"
+            element={
+              <PrivateRoute>
+                <StudentList />
+              </PrivateRoute>
+            }
+          />
+          <Route
+            path="/students/new"
+            element={
+              <PrivateRoute>
+                <RoleGuard role="admin">
+                  <StudentForm />
+                </RoleGuard>
+              </PrivateRoute>
+            }
+          />
+          <Route
+            path="/students/:id"
+            element={
+              <PrivateRoute>
+                <StudentDetail />
+              </PrivateRoute>
+            }
+          />
+          <Route
+            path="/students/:id/edit"
+            element={
+              <PrivateRoute>
+                <RoleGuard role="admin">
+                  <StudentForm />
                 </RoleGuard>
               </PrivateRoute>
             }
