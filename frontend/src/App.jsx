@@ -5,6 +5,7 @@ import PrivateRoute from "./components/PrivateRoute";
 import RoleGuard from "./components/RoleGuard";
 import Login from "./pages/Login";
 import Register from "./pages/Register";
+import Dashboard from "./pages/Dashboard";
 import CourseList from "./pages/CourseList";
 import CourseForm from "./pages/CourseForm";
 import StudentList from "./pages/StudentList";
@@ -23,7 +24,7 @@ export default function App() {
             path="/dashboard"
             element={
               <PrivateRoute>
-                <div className="p-8">Dashboard (placeholder)</div>
+                <Dashboard />
               </PrivateRoute>
             }
           />
