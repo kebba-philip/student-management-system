@@ -13,15 +13,12 @@ const app = express();
 app.use(cors({ origin: process.env.CLIENT_URL, credentials: true }));
 app.use(express.json());
 
-// Health check (public)
+// health check (public)
 app.get("/api/health", (req, res) => {
   res.json({ status: "ok" });
 });
 
-// Route mounts will be added in later modules:
-// app.use('/api/auth', require('./routes/authRoutes'));
-// app.use('/api/courses', require('./routes/courseRoutes'));
-// app.use('/api/students', require('./routes/studentRoutes'));
+app.use("/api/auth", authRoutes);
 
 app.use(notFound);
 app.use(errorHandler);
