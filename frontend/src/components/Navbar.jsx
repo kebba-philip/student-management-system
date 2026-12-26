@@ -13,7 +13,7 @@ export default function Navbar() {
   return (
     <nav className="bg-slate-800 text-white shadow">
       <div className="max-w-6xl mx-auto px-4 py-3 flex justify-between items-center">
-        <Link to="/" className="text-xl font-bold">
+        <Link to={user ? '/dashboard' : '/login'} className="text-xl font-bold">
           SMS
         </Link>
         <div className="flex items-center gap-4">

@@ -1,5 +1,5 @@
 import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
-import { AuthProvider } from "./context/AuthContext";
+import { AuthProvider, useAuth } from './context/AuthContext';
 import Navbar from "./components/Navbar";
 import PrivateRoute from "./components/PrivateRoute";
 import RoleGuard from "./components/RoleGuard";
@@ -11,6 +11,12 @@ import CourseForm from "./pages/CourseForm";
 import StudentList from "./pages/StudentList";
 import StudentForm from "./pages/StudentForm";
 import StudentDetail from "./pages/StudentDetail";
+
+function HomeRedirect() {
+  const { user, loading } = useAuth();
+  if (loading) return null;
+  return <Navigate to={user ? '/dashboard' : '/login'} replace />;
+}
 
 export default function App() {
   return (
@@ -92,6 +98,7 @@ export default function App() {
               </PrivateRoute>
             }
           />
+          <Route path="/" element={<HomeRedirect />} />
           <Route path="*" element={<Navigate to="/login" replace />} />
         </Routes>
       </BrowserRouter>
