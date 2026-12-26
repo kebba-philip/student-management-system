@@ -8,13 +8,13 @@ export default function Alert({ type = "info", message, onClose }) {
   };
   return (
     <div
-      className={`border rounded-md px-4 py-3 flex justify-between items-center ${styles[type]}`}
+      className={`rounded-lg border px-4 py-3 flex justify-between items-center gap-4 ${styles[type]}`}
     >
       <span>{message}</span>
       {onClose && (
         <button
           onClick={onClose}
-          className="font-bold ml-4"
+          className="text-lg font-bold opacity-60 hover:opacity-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 focus-visible:ring-offset-2"
           aria-label="dismiss"
         >
           ×
